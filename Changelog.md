@@ -94,3 +94,5 @@
   * Add validation of URI format
   * Add preferences
   * Review of original code
+
+[![Analytics](https://ga-beacon.appspot.com/UA-9910596-2/changelog)](https://github.com/igrigorik/ga-beacon)
