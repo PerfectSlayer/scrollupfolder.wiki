@@ -1,6 +1,10 @@
 # Changelog
 
-#### Version 4.2.10 (lastest):
+#### Version 4.2.11 (lastest):
+  * Update addon hosting to GitHub
+  * Fix a Spanish translation
+
+#### Version 4.2.10:
   * Add electrolysis compatibility
   * Update sv-SE translation (thanks to hiroshi)
   * Update compatibility to Firefox 37
