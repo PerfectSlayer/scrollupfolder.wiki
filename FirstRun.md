@@ -46,3 +46,5 @@ This is the preferences window:
   * _Do nothing_
   * _Replace with current URL_
   * _Force to load_
+
+[![Analytics](https://ga-beacon.appspot.com/UA-9910596-2/firstrun)](https://github.com/igrigorik/ga-beacon)
