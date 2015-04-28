@@ -1,6 +1,10 @@
 # Changelog
 
-#### Version 4.2.11 (lastest):
+#### Version 4.2.12 (lastest):
+  * Add option to parse URL anchor
+  * Fix duplicate French translation
+
+#### Version 4.2.11:
   * Drop support for older than Firefox 4 versions
   * Update addon hosting to GitHub
   * Fix a Spanish translation
