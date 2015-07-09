@@ -1,6 +1,6 @@
 #### Version 5.0.0 (development):
-This is a new major version. The extension was fully rewrote for the upcoming versions of Firefox.    
-The extension should act and behave like the 4.x.x version except it's now restart-less!
+This is a new major version. The extension **was fully rewrote** for the upcoming versions of Firefox. 
+It should act and behave like the 4.x.x version except it's now restart-less!
   * New add-on implementation based on Jetpack SDK
     * Could be installed or updated without restarting browser
     * No more Firefox version compatibility issue
