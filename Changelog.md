@@ -1,5 +1,3 @@
-# Changelog
-
 #### Version 5.0.0 (development):
 This is a new major version. The extension was fully rewrote for the upcoming versions of Firefox.    
 The extension should act and behave like the 4.x.x version except it's now restart-less!
@@ -7,8 +5,7 @@ The extension should act and behave like the 4.x.x version except it's now resta
     * Could be installed or updated without restarting browser
     * No more Firefox version compatibility issue
 
-I spend a lot of time to test this new version. Nevertheless, if you find a bug, please [fill an issue](https://github.com/PerfectSlayer/scrollupfolder/issues/new).    
-If you would like to add or fix a translation, fell free to fork or open an issue with locales in plain text if you are not comfortable with Github.
+I spend a lot of time to test this new version. Nevertheless, if you find a bug, please [fill an issue](https://github.com/PerfectSlayer/scrollupfolder/issues/new). If you would like to add or fix a translation, fell free to fork or open an issue with locales in plain text if you are not comfortable with Github.
 
 #### Version 4.2.12 (lastest):
   * Add option to parse URL anchor
