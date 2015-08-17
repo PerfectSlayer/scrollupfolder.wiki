@@ -1,4 +1,10 @@
-#### Version 5.0.0 (development):
+#### Version 5.0.1:
+  * Fix freeze with FTP protocol (thanks to atomGit) 
+  * Fix crash on private browsing (thanks to Peuj)
+  * Update SR locale (thanks to DakSrbija)
+  * Update ES locale (thanks to RigoNet)
+
+#### Version 5.0.0:
 This is a new major version. The extension **was fully rewrote** for the upcoming versions of Firefox. 
 It should act and behave like the 4.x.x version except it's now restart-less!
   * New add-on implementation based on Jetpack SDK
@@ -7,7 +13,7 @@ It should act and behave like the 4.x.x version except it's now restart-less!
 
 I spend a lot of time to test this new version. Nevertheless, if you find a bug, please [fill an issue](https://github.com/PerfectSlayer/scrollupfolder/issues/new). If you would like to add or fix a translation, fell free to fork or open an issue with locales in plain text if you are not comfortable with Github.
 
-#### Version 4.2.12 (lastest):
+#### Version 4.2.12:
   * Add option to parse URL anchor
   * Fix duplicate French translation
 
