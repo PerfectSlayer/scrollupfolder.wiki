@@ -1,3 +1,12 @@
+#### Version 5.1.0:
+  * Add support for ecmascript 6 for Firefox 44
+  * Add support for jpm tool
+  * Fix case where several popups could be opened at the first launch
+  * Fix issue on clicked URL from panel on mouse only mode
+  * Improve url computation and selection
+  * Add unit tests on path computation
+  * Global clean up and code formatting
+
 #### Version 5.0.1:
   * Fix freeze with FTP protocol (thanks to atomGit) 
   * Fix crash on private browsing (thanks to Peuj)
