@@ -1,3 +1,6 @@
+#### Version 5.1.1:
+  * Fix experimental JavaScript API use (thanks to AMO reviewer Rob W)
+
 #### Version 5.1.0:
   * Add support for [EcmaScript 6 for Firefox 44](https://blog.mozilla.org/addons/2015/10/14/breaking-changes-let-const-firefox-nightly-44/)
   * Add support for [jpm tool](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm)
