@@ -1,5 +1,7 @@
 #### Version 5.1.2:
   * Fix missing add-on icon in add-on manager (thanks to Gitoffthelawn)
+#### Version 5.2.0:
+  * Add Electrolysis (e10s) support
 
 #### Version 5.1.1:
   * Fix experimental JavaScript API use (thanks to AMO reviewer Rob W)
