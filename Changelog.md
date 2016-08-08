@@ -1,6 +1,6 @@
 #### Version 5.2.1:
-  * Improve locales and icon packaging for jpm fixes
-  * Fix typo (thanks to @sanspace)
+  * Improve locales and icon packaging for jpm fixes ([locale fix](https://github.com/mozilla-jetpack/jpm/issues/479) and [icon fix](https://github.com/mozilla-jetpack/jpm/issues/197))
+  * Fix typo (thanks to sanspace)
 
 #### Version 5.2.0:
   * Add Electrolysis (e10s) support
