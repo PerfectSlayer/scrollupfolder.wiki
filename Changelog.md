@@ -1,3 +1,7 @@
+#### Version 5.2.1:
+  * Improve locales and icon packaging for jpm fixes
+  * Fix typo (thanks to @sanspace)
+
 #### Version 5.2.0:
   * Add Electrolysis (e10s) support
 
