@@ -1,3 +1,6 @@
+#### Version 5.3.0:
+  * Fix copied URL when scrolling (thanks to atomGit)
+
 #### Version 5.2.1:
   * Improve locales and icon packaging for jpm fixes ([locale fix](https://github.com/mozilla-jetpack/jpm/issues/479) and [icon fix](https://github.com/mozilla-jetpack/jpm/issues/197))
   * Fix typo (thanks to sanspace)
