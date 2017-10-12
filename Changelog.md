@@ -1,3 +1,9 @@
+## Firefox 57 & WebExtension
+**The version 6 is currently in development. It will use the [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) API in order to work with Firefox 57 and further.**    
+Feel free to [check the progress and participate to the development](https://github.com/PerfectSlayer/scrollupfolder/issues/40) by providing idea and feedback.
+
+## Changelog
+
 #### Version 5.3.0:
   * Fix copied URL when scrolling (thanks to atomGit)
 
