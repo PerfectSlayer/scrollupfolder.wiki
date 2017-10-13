@@ -1,6 +1,9 @@
 ## Firefox 57 & WebExtension
-**The version 6 is currently in development. It will use the [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions) API in order to work with Firefox 57 and further.**    
-Feel free to [check the progress and participate to the development](https://github.com/PerfectSlayer/scrollupfolder/issues/40) by providing idea and feedback.
+The version 6 is currently in development. It will use the WebExtensions API in order to work with Firefox 57 and further.      
+
+**The next version will change its name! [Please take the survey 📝](https://docs.google.com/forms/d/e/1FAIpQLSeiFnNVDock3nitsnasOnLTBrxk87iI442S3y5UeSSA6zyx0g/viewform) to tell me which name you want! 🙇**    
+
+In the meantime, feel free to check the progress and participate to the development [#40](https://github.com/PerfectSlayer/scrollupfolder/issues/40) by providing idea and feedback.
 
 ## Changelog
 
