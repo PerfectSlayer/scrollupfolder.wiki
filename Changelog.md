@@ -3,7 +3,7 @@ The version 6 is currently in development. It will use the WebExtensions API in 
 
 **The next version will change its name! [Please take the survey 📝](https://docs.google.com/forms/d/e/1FAIpQLSeiFnNVDock3nitsnasOnLTBrxk87iI442S3y5UeSSA6zyx0g/viewform) to tell me which name you want! 🙇**    
 
-In the meantime, feel free to check the progress and participate to the development [#40](https://github.com/PerfectSlayer/scrollupfolder/issues/40) by providing idea and feedback.
+In the meantime, feel free to check the progress and participate to the development by providing idea and feedback. [#40](https://github.com/PerfectSlayer/scrollupfolder/issues/40)
 
 ## Changelog
 
