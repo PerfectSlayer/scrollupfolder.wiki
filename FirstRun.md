@@ -31,7 +31,7 @@ If you would like to configure the extension behavior, you could reach the prefe
 
 From here, you could change the following settings:
 * _Enable icon in address bar:_ allow you to **hide address bar icon**,
-* _Enable `ALT` (+`SHIFT`) +`UP`/`DOWN` shortcuts:_ allow you to **disable keyboard shortcuts**,
+* _Enable <kbd>Alt</kbd> (+<kbd>Shift</kbd>) +<kbd>Up</kbd>/<kbd>Down</kbd> shortcuts:_ allow you to **disable keyboard shortcuts**,
 * _Parse anchor URL</i>:_ also propose the current address **without anchor** as parent folder,
 * _Parse GET variables</i>:_ also propose the current address **without GET variables** as parent folder.
 
