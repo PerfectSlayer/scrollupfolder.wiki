@@ -1,50 +1,38 @@
 # Introduction
 
-Thanks you for using Scroll Up Folder !  
-This page may quickly learn you how to use this extension.
+Thanks you for using Scroll Up Folder!    
+This page may quickly learn you how to use this extension.    
+
+_Notice:_ The extension was just updated to WebExtensions API and some features are still missing (translations for examples). Thanks to wait for the coming updates. **In the mean time, the next version will change its name! [Please take the survey 📝](https://docs.google.com/forms/d/e/1FAIpQLSeiFnNVDock3nitsnasOnLTBrxk87iI442S3y5UeSSA6zyx0g/viewform) to tell me which name you want! 🙇** 
 
 # Usage
 
-## ![Mouse](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/mouseicon.png) Mouse
+## ![address bar icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/urlbaricon.png) Address bar icon
 
-#### ![urlbar icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/urlbaricon.png) Url bar icon
+![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/panel.png)   
+Clicking on the toolbar icon opens panel with all folders. The highlighted row is your current address.  
+Click on any folder to load it in the current tab.
 
-Clicking on the toolbar icon opens panel below url bar with all folders. The bold row is your current address.  
-You may click one to change url bar address with the selected address. You could also double-click on one row to load the selected address.
+## ![keyboard icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/keyboardicon.png) Keyboard shortcuts
 
-_Tip:_ Once you select an address, you may immediatly type its end in your url bar.
-
-#### ![urlbar address](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/urlbaraddress.png) Url bar address
-
-Move your mouse over the url bar. Scroll up or down to browse folders.  
-Once the desired folder is shown, middle-clic to load the display url.
-
-_Tip:_ You may reload a page by middle-click the url bar.
-
-## ![keyboard icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/keyboardicon.png) Keyboard
-
-When your url bar is selected, press ALT key to open panel below url bar with all folders. The bold row is your current address.  
-Press UP or DOWN keys to browse folders and change url bar address.  
-You may type the end of your address or press ENTER key to load the address.
-
-_Tip:_ You may select your url bar by using the CTRL+L shortcut if you don't want use your mouse at all.
+Anytime while browsing, you could use the following shortcuts:
+* <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> to navigate to the **upper folder**,
+* <kbd>Alt</kbd>+<kbd>Up</kbd> to navigate to the **next folder up**,
+* <kbd>Alt</kbd>+<kbd>Down</kbd> to navigate to the **next deeper folder**,
+* <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> to navigate to the **deepest folder**.
 
 
-## ![preferences icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/preferencesicon.png) Preferences
+# ![preferences icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/preferencesicon.png) Preferences
 
-This is the preferences window:  
+If you would like to configure the extension behavior, you could reach the preferences window from the extension listing
+:  
+![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/extension-list.png)    
 ![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/preferences.png)
 
-* _Show button in address bar:_ allow you to hide url bar icon,
-* _Control mode:_ change the way to use your extension,
-  * _Mouse only_
-  * _Keyboard only_
-  * _Both (mouse & keyboard)_
-* _Invert scroll axis:_ if checked, goes up when scrolled down,
-* _Parse GET variables in URL also</i>:_ also propose the current address without GET variables as parent folder,
-* _Action to perform when trying to load a no wellformed url:_ what happens if you want load a non URL text in your url bar with the extension,
-  * _Do nothing_
-  * _Replace with current URL_
-  * _Force to load_
+From here, you could change the following settings:
+* _Enable icon in address bar:_ allow you to **hide address bar icon**,
+* _Enable `ALT` (+`SHIFT`) +`UP`/`DOWN` shortcuts:_ allow you to **disable keyboard shortcuts**,
+* _Parse anchor URL</i>:_ also propose the current address **without anchor** as parent folder,
+* _Parse GET variables</i>:_ also propose the current address **without GET variables** as parent folder.
 
 [![Analytics](https://ga-beacon.appspot.com/UA-9910596-2/firstrun)](https://github.com/igrigorik/ga-beacon)
