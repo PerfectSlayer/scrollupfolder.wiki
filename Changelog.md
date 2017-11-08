@@ -1,11 +1,25 @@
-## Firefox 57 & WebExtension
-The version 6 is currently in development. It will use the WebExtensions API in order to work with Firefox 57 and further.      
-
+## Upcoming version
+    
 **The next version will change its name! [Please take the survey 📝](https://docs.google.com/forms/d/e/1FAIpQLSeiFnNVDock3nitsnasOnLTBrxk87iI442S3y5UeSSA6zyx0g/viewform) to tell me which name you want! 🙇**    
 
-In the meantime, feel free to check the progress and participate to the development by providing idea and feedback. [#40](https://github.com/PerfectSlayer/scrollupfolder/issues/40)
-
 ## Changelog
+
+#### Version 6.0.0
+This is a new major version. The extension **was rewrote from scratch** for the version 57 of Firefox and further.    
+All addons must now use the WebExtensions API only. So some features will be different in this new version:
+
+  * Add a new folder panel,
+  * Add new keybord shortcuts:
+    * <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> to navigate to the upper folder,
+    * <kbd>Alt</kbd>+<kbd>Up</kbd> to navigate to the next folder up,
+    * <kbd>Alt</kbd>+<kbd>Down</kbd> to navigate to the next deeper folder,
+    * <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> to navigate to the deepest folder.
+  * Add a new option view.
+
+Visit [the first run wiki page](https://github.com/PerfectSlayer/scrollupfolder/blob/master/FirstRun.md) to discover how to use it.    
+Please keep in mind some features are still missing (like translations or open in a new tab) and don't post bad review because you miss them. Instead, [come discuss about which one you would like to see added next!](https://github.com/PerfectSlayer/scrollupfolder/issues/42) 👍 
+
+Thanks to Gitoffthelawn for motivating me to port this addon.
 
 #### Version 5.3.0:
   * Fix copied URL when scrolling (thanks to atomGit)
