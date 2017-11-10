@@ -5,7 +5,7 @@
 ## Changelog
 
 #### Version 6.0.0
-This is a new major version. The extension **was rewrote from scratch** for the version 57 of Firefox and further.    
+This is a new major version. The extension **was written from scratch** for the version 57 of Firefox and further.    
 All addons must now use the WebExtensions API only. So some features will be different in this new version:
 
   * Add a new folder panel,
