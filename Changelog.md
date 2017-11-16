@@ -21,7 +21,7 @@ All addons must now use the WebExtensions API only. So some features will be dif
     * <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> to navigate to the deepest folder.
   * Add a new option view.
 
-Visit [the first run wiki page](https://github.com/PerfectSlayer/scrollupfolder/blob/master/FirstRun.md) to discover how to use it.    
+Visit [the first run wiki page](https://github.com/PerfectSlayer/scrollupfolder/wiki/FirstRun) to discover how to use it.    
 Please keep in mind some features are still missing (like translations or open in a new tab) and don't post bad review because you miss them. Instead, [come discuss about which one you would like to see added next!](https://github.com/PerfectSlayer/scrollupfolder/issues/42) 👍 
 
 Thanks to Gitoffthelawn for motivating me to port this addon.
