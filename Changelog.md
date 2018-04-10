@@ -6,8 +6,13 @@
 
 ## Changelog
 
+#### Version 6.1.0
+  * Add parse domain feature (thanks to debuggings)
+  * Fix settings loading when no previous value
+  * Fix selected item when tab cache is invalidated
+
 #### Version 6.0.1
-  * Fix settings not loaded at startup (thanks to  Gregory-K)
+  * Fix settings not loaded at startup (thanks to Gregory-K)
 
 #### Version 6.0.0
 This is a new major version. The extension **was written from scratch** for the version 57 of Firefox and further.    
