@@ -7,13 +7,13 @@ _Notice:_ The extension was just updated to WebExtensions API and some features 
 
 # Usage
 
-## ![address bar icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/urlbaricon.png) Address bar icon
+## ![address bar icon](urlbaricon.png) Address bar icon
 
-![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/panel.png)   
+![preferences window](panel.png)   
 Clicking on the toolbar icon opens panel with all folders. The highlighted row is your current address.  
 Click on any folder to load it in the current tab.
 
-## ![keyboard icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/keyboardicon.png) Keyboard shortcuts
+## ![keyboard icon](keyboardicon.png) Keyboard shortcuts
 
 Anytime while browsing, you could use the following shortcuts:
 * <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Up</kbd> to navigate to the **upper folder**,
@@ -22,12 +22,12 @@ Anytime while browsing, you could use the following shortcuts:
 * <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Down</kbd> to navigate to the **deepest folder**.
 
 
-# ![preferences icon](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/preferencesicon.png) Preferences
+# ![preferences icon](preferencesicon.png) Preferences
 
 If you would like to configure the extension behavior, you could reach the preferences window from the extension listing
 :  
-![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/extension-list.png)    
-![preferences window](https://raw.githubusercontent.com/PerfectSlayer/scrollupfolder/wiki/preferences.png)
+![preferences window](extension-list.png)    
+![preferences window](preferences.png)
 
 From here, you could change the following settings:
 * _Enable icon in address bar:_ allow you to **hide address bar icon**,
