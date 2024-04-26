@@ -6,6 +6,9 @@
 
 ## Changelog
 
+#### Version 6.1.1
+  * Update addon signature according the new Mozilla policies
+
 #### Version 6.1.0
   * Add parse domain feature (thanks to debuggings)
   * Fix settings loading when no previous value
